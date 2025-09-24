@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 2 - Debugging & DOM Manipulation</title>
+</head>
+<body>
+  <button id="helloBtn">Click Me</button>
+
+  <script>
+    const button = document.getElementById("helloBtn");
+
+    button.addEventListener("click", () => {
+      
+      button.disabled = true;
+
+      
+      const data = {
+        message: "Hello from Najahak!",
+        status: "success",
+        timestamp: new Date().toISOString(),
+        user: "Guest"
+      };
+
+      
+      alert(JSON.stringify(data, null, 2));
+
+      
+      setTimeout(() => {
+        button.disabled = false;
+      }, 1000);
+    });
+  </script>
+</body>
+</html>

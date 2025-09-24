@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Card</title>
+  <style>
+   
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f2f2f2;
+    }
+
+    .card {
+      width: 90%;
+      max-width: 350px;
+      padding: 20px;
+      text-align: center;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: background-color 0.5s ease;
+    }
+
+    .card h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .card button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      background-color: #007bff;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .card button:hover {
+      background-color: #0056b3;
+    }
+
+
+    .active {
+      background-color: #ffe4b5; 
+    }
+  </style>
+</head>
+<body>
+  <div class="card" id="card">
+    <h2>Interactive Card</h2>
+    <button id="toggleBtn">Toggle Background</button>
+  </div>
+
+  <script>
+    const card = document.getElementById('card');
+    const button = document.getElementById('toggleBtn');
+
+    button.addEventListener('click', () => {
+      card.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
